@@ -1,42 +1,43 @@
-# Real-time Chat with Python & FastAPI
+Real-Time Chat App using Python & FastAPI
 
-A clean, clear, and efficient real-time chat application designed to demonstrate robust **System Design** and **Data Structure** principles.
+A lightweight and scalable real-time chat system built to showcase strong System Design concepts and efficient use of Data Structures.
 
-## 🚀 Features
-- **1:1 Real-time Messaging** (HashMap routing)
-- **Offline Messaging** (Deque queuing) 
-- **Group Chat** (Set membership)
-- **Presence System** (Online/Offline status)
-- **Multi-device Support**
+Key Capabilities
 
-## 🛠️ Setup
+Private 1-to-1 Messaging (User routing via HashMap)
 
-1. **Install Dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
+Message Queue for Offline Users (Implemented using Deque)
 
-2. **Run Server**
-   ```bash
-   uvicorn server.main:app --host 0.0.0.0 --port 8000 --reload
-   ```
+Group Conversations (Managed through Set-based membership)
 
-3. **Run Client(s)**
-   Open multiple terminals:
-   ```bash
-   # Terminal 1
-   python client/client.py alice
+User Presence Tracking (Online/Offline indicators)
 
-   # Terminal 2
-   python client/client.py bob
-   ```
+Support for Multiple Devices per User
 
-## 💬 Commands
-- **Direct Message**: `@bob Hello!`
-- **Join Group**: `/join devs`
-- **Group Message**: `#devs Hi Team!`
-- **Block User**: `/block alice`
-- **Typing Indicator**: `/typing bob`
+🔧 Installation & Execution
+1️⃣ Install Required Packages
+pip install -r requirements.txt
+2️⃣ Start the Backend Server
+uvicorn server.main:app --host 0.0.0.0 --port 8000 --reload
+3️⃣ Launch Chat Clients
 
-## 📚 For Verification / Exams
-Check `viva_explanation.md` for a detailed breakdown of the internal data structures and architecture logic.
+Open separate terminal windows:
+
+# Terminal 1
+python client/client.py alice
+# Terminal 2
+python client/client.py bob
+💡 Available Commands
+
+Send Direct Message:
+
+@bob Hello!
+
+Enter a Group:
+
+/join devs
+
+Send Message to Group:
+
+#devs Hi Team!
+
