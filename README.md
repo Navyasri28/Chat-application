@@ -1,43 +1,30 @@
-Real-Time Chat App using Python & FastAPI
+# Real-Time Chat App (Python + FastAPI)
 
-A lightweight and scalable real-time chat system built to showcase strong System Design concepts and efficient use of Data Structures.
+A lightweight real-time chat application built using **Python** and **FastAPI**.  
+This project demonstrates basic system design concepts and efficient use of data structures.
 
-Key Capabilities
+---
 
-Private 1-to-1 Messaging (User routing via HashMap)
+## Features
 
-Message Queue for Offline Users (Implemented using Deque)
+- 1:1 real-time messaging  
+- Offline message support  
+- Group chat  
+- Online/Offline user status  
+- Multi-device support  
 
-Group Conversations (Managed through Set-based membership)
+---
 
-User Presence Tracking (Online/Offline indicators)
+## Installation
 
-Support for Multiple Devices per User
+### 1. Install Dependencies
 
-🔧 Installation & Execution
-1️⃣ Install Required Packages
+```bash
 pip install -r requirements.txt
-2️⃣ Start the Backend Server
+2. Start the Server
 uvicorn server.main:app --host 0.0.0.0 --port 8000 --reload
-3️⃣ Launch Chat Clients
-
-Open separate terminal windows:
-
+3. Run Clients (Open Multiple Terminals)
 # Terminal 1
 python client/client.py alice
 # Terminal 2
 python client/client.py bob
-💡 Available Commands
-
-Send Direct Message:
-
-@bob Hello!
-
-Enter a Group:
-
-/join devs
-
-Send Message to Group:
-
-#devs Hi Team!
-
